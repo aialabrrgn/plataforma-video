@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: mulish;
+}
+@font-face {
+    font-family: mulish;
+    src: url(font/Mulish-Medium.ttf);
+}
+
+:root{
+    --color-principal: #834dfc
+}
+
+.fondo {
+    min-width: 100vh;
+    min-height: 100vh;
+    background-color: var(--color-principal);
+    color: white;
+}
+.cabecera {
+    width: 100vh;
+    display: flex;
+    justify-content: space-between;
+}
+.cabecera__logo{
+    width: 50%;
+}
+
+.cabecera__logo--img {
+    width: 80px;
+    display: block;
+}
+
+.cabecera__perfil{
+    width: 50%;
+}
+
+.perfil__foto {
+    width: 40px;
+}
